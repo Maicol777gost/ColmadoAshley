@@ -1,0 +1,10 @@
+{
+  "name": "colmado-la-chercha-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "cd server && npm install",
+    "build": "echo 'Build complete'",
+    "start": "node server/index.js"
+  }
+}
